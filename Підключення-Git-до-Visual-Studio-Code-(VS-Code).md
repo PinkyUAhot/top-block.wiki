@@ -82,5 +82,15 @@ G:\wamp64\www\maratnews.test\wp-content\themes\kadence-child\template-parts\bloc
 - Команди більше не потрібні вручну у PowerShell
 
 ---
+🔹 КРОК 4. Зроби commit і push прямо в інтерфейсі
+Зміни будь-який файл (наприклад, .css)
+
+У вкладці Source Control натисни + навпроти файлу (це git add)
+
+Введи повідомлення: оновив стиль
+
+Натисни ✔ (це git commit)
+
+Зʼявиться кнопка Sync Changes або Push — натисни (це git push)
 
 🎯 Це ідеально підходить для роботи з шорткодами WordPress, якщо ви хочете тримати структуру чистою та контрольованою.
